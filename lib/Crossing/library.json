@@ -1,0 +1,7 @@
+{
+  "name": "Crossing",
+  "version": "0.4.0",
+  "description": "Hardware-independent grade crossing controller: gates, alternating lamps and bell.",
+  "frameworks": "*",
+  "platforms": "*"
+}

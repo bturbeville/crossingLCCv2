@@ -1,0 +1,176 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/bob/Arduino/Nano12IO/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o	array:targets
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.build
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.compatlib
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.toolchain
+0	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:libsource_dirs
+0	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/Arduino\/Nano12IO\/include",$/;"	s	array:configurations.0.browse.path
+0	.vscode/c_cpp_properties.json	/^                "-mmcu=atmega328p",$/;"	s	array:configurations.0.compilerArgs
+0	.vscode/c_cpp_properties.json	/^                "PLATFORMIO=60118",$/;"	s	array:configurations.0.defines
+0	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/Arduino\/Nano12IO\/include",$/;"	s	array:configurations.0.includePath
+0	.vscode/c_cpp_properties.json	/^        {$/;"	o	array:configurations
+0	.vscode/extensions.json	/^        "ms-vscode.cpptools-extension-pack"$/;"	s	array:unwantedRecommendations
+0	.vscode/launch.json	/^        {$/;"	o	array:configurations
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o	array:targets
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.build
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.compatlib
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.toolchain
+1	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:libsource_dirs
+1	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/Arduino\/Nano12IO\/src",$/;"	s	array:configurations.0.browse.path
+1	.vscode/c_cpp_properties.json	/^                ""$/;"	s	array:configurations.0.compilerArgs
+1	.vscode/c_cpp_properties.json	/^                "ARDUINO_AVR_NANO",$/;"	s	array:configurations.0.defines
+1	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/Arduino\/Nano12IO\/src",$/;"	s	array:configurations.0.includePath
+1	.vscode/launch.json	/^        {$/;"	o	array:configurations
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o	array:targets
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.build
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.compatlib
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.toolchain
+2	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:libsource_dirs
+2	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/cores\/arduino",$/;"	s	array:configurations.0.browse.path
+2	.vscode/c_cpp_properties.json	/^                "F_CPU=16000000L",$/;"	s	array:configurations.0.defines
+2	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/cores\/arduino",$/;"	s	array:configurations.0.includePath
+2	.vscode/launch.json	/^        {$/;"	o	array:configurations
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o	array:targets
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.build
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.compatlib
+3	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:libsource_dirs
+3	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/variants\/eighta/;"	s	array:configurations.0.browse.path
+3	.vscode/c_cpp_properties.json	/^                "ARDUINO_ARCH_AVR",$/;"	s	array:configurations.0.defines
+3	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/variants\/eightanalo/;"	s	array:configurations.0.includePath
+4	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o	array:targets
+4	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+4	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+4	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+4	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:includes.compatlib
+4	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/EEPRO/;"	s	array:configurations.0.browse.path
+4	.vscode/c_cpp_properties.json	/^                "ARDUINO=10808",$/;"	s	array:configurations.0.defines
+4	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/EEPROM\/s/;"	s	array:configurations.0.includePath
+5	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+5	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+5	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:defines
+5	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/HID\//;"	s	array:configurations.0.browse.path
+5	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/HID\/src"/;"	s	array:configurations.0.includePath
+5	.vscode/c_cpp_properties.json	/^                "__AVR_ATmega328P__",$/;"	s	array:configurations.0.defines
+6	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+6	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+6	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/SPI\//;"	s	array:configurations.0.browse.path
+6	.vscode/c_cpp_properties.json	/^                ""$/;"	s	array:configurations.0.defines
+6	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/SPI\/src"/;"	s	array:configurations.0.includePath
+7	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cc_flags
+7	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+7	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/Softw/;"	s	array:configurations.0.browse.path
+7	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/SoftwareS/;"	s	array:configurations.0.includePath
+8	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+8	.vscode/c_cpp_properties.json	/^                    "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/Wire\//;"	s	array:configurations.0.browse.path
+8	.vscode/c_cpp_properties.json	/^                "\/home\/bob\/.platformio\/packages\/framework-arduino-avr\/libraries\/Wire\/src/;"	s	array:configurations.0.includePath
+9	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	array:cxx_flags
+9	.vscode/c_cpp_properties.json	/^                    ""$/;"	s	array:configurations.0.browse.path
+9	.vscode/c_cpp_properties.json	/^                ""$/;"	s	array:configurations.0.includePath
+board	platformio.ini	/^board = nanoatmega328new$/;"	k	section:env:nanoatmega328new
+browse	.vscode/c_cpp_properties.json	/^            "browse": {$/;"	o	object:configurations.0
+build	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a	object:includes
+build_type	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+cStandard	.vscode/c_cpp_properties.json	/^            "cStandard": "gnu11",$/;"	s	object:configurations.0
+cc_flags	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a
+cc_path	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+compatlib	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a	object:includes
+compilerArgs	.vscode/c_cpp_properties.json	/^            "compilerArgs": [$/;"	a	object:configurations.0
+compilerPath	.vscode/c_cpp_properties.json	/^            "compilerPath": "\/home\/bob\/.platformio\/packages\/toolchain-atmelavr\/bin\/avr-gc/;"	s	object:configurations.0
+compiler_type	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+configurations	.vscode/c_cpp_properties.json	/^    "configurations": [$/;"	a
+configurations	.vscode/launch.json	/^    "configurations": [$/;"	a
+cppStandard	.vscode/c_cpp_properties.json	/^            "cppStandard": "gnu++11",$/;"	s	object:configurations.0
+cxx_flags	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a
+cxx_path	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+defines	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a
+defines	.vscode/c_cpp_properties.json	/^            "defines": [$/;"	a	object:configurations.0
+description	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.0
+description	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	z	object:targets.1
+description	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	z	object:targets.2
+description	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	z	object:targets.3
+description	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	z	object:targets.4
+env:nanoatmega328new	platformio.ini	/^[env:nanoatmega328new]$/;"	s
+env_name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+executable	.vscode/launch.json	/^            "executable": "\/home\/bob\/Arduino\/Nano12IO\/.pio\/build\/nanoatmega328new\/firmwa/;"	s	object:configurations.0
+executable	.vscode/launch.json	/^            "executable": "\/home\/bob\/Arduino\/Nano12IO\/.pio\/build\/nanoatmega328new\/firmwa/;"	s	object:configurations.1
+executable	.vscode/launch.json	/^            "executable": "\/home\/bob\/Arduino\/Nano12IO\/.pio\/build\/nanoatmega328new\/firmwa/;"	s	object:configurations.2
+extra	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o
+flash_images	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a	object:extra
+framework	platformio.ini	/^framework = arduino$/;"	k	section:env:nanoatmega328new
+gdb_path	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+group	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.0
+group	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.1
+group	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.2
+group	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.3
+group	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.4
+includePath	.vscode/c_cpp_properties.json	/^            "includePath": [$/;"	a	object:configurations.0
+includes	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	o
+internalConsoleOptions	.vscode/launch.json	/^            "internalConsoleOptions": "openOnSessionStart"$/;"	s	object:configurations.1
+internalConsoleOptions	.vscode/launch.json	/^            "internalConsoleOptions": "openOnSessionStart",$/;"	s	object:configurations.0
+internalConsoleOptions	.vscode/launch.json	/^            "internalConsoleOptions": "openOnSessionStart",$/;"	s	object:configurations.2
+libsource_dirs	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a
+limitSymbolsToIncludedHeaders	.vscode/c_cpp_properties.json	/^                "limitSymbolsToIncludedHeaders": true,$/;"	b	object:configurations.0.browse
+loadMode	.vscode/launch.json	/^            "loadMode": "manual"$/;"	s	object:configurations.2
+loop	src/main.cpp	/^void loop() {$/;"	f	typeref:typename:void
+myFunction	src/main.cpp	/^int myFunction(int x, int y) {$/;"	f	typeref:typename:int
+name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.0
+name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.1
+name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.2
+name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.3
+name	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.4
+name	.vscode/c_cpp_properties.json	/^            "name": "PlatformIO",$/;"	s	object:configurations.0
+name	.vscode/launch.json	/^            "name": "PIO Debug (skip Pre-Debug)",$/;"	s	object:configurations.1
+name	.vscode/launch.json	/^            "name": "PIO Debug (without uploading)",$/;"	s	object:configurations.2
+name	.vscode/launch.json	/^            "name": "PIO Debug",$/;"	s	object:configurations.0
+path	.vscode/c_cpp_properties.json	/^                "path": [$/;"	a	object:configurations.0.browse
+platform	platformio.ini	/^platform = atmelavr$/;"	k	section:env:nanoatmega328new
+preLaunchTask	.vscode/launch.json	/^            "preLaunchTask": {$/;"	o	object:configurations.0
+prog_path	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s
+projectEnvName	.vscode/launch.json	/^            "projectEnvName": "nanoatmega328new",$/;"	s	object:configurations.0
+projectEnvName	.vscode/launch.json	/^            "projectEnvName": "nanoatmega328new",$/;"	s	object:configurations.1
+projectEnvName	.vscode/launch.json	/^            "projectEnvName": "nanoatmega328new",$/;"	s	object:configurations.2
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.0
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.1
+request	.vscode/launch.json	/^            "request": "launch",$/;"	s	object:configurations.2
+setup	src/main.cpp	/^void setup() {$/;"	f	typeref:typename:void
+svd_path	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	z
+targets	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a
+task	.vscode/launch.json	/^                "task": "Pre-Debug"$/;"	s	object:configurations.0.preLaunchTask
+title	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.0
+title	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.1
+title	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.2
+title	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.3
+title	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	s	object:targets.4
+toolchain	.pio/build/nanoatmega328new/idedata.json	/^{"build_type": "release", "env_name": "nanoatmega328new", "libsource_dirs": ["\/home\/bob\/Ardui/;"	a	object:includes
+toolchainBinDir	.vscode/launch.json	/^            "toolchainBinDir": "\/home\/bob\/.platformio\/packages\/toolchain-atmelavr\/bin",$/;"	s	object:configurations.0
+toolchainBinDir	.vscode/launch.json	/^            "toolchainBinDir": "\/home\/bob\/.platformio\/packages\/toolchain-atmelavr\/bin",$/;"	s	object:configurations.1
+toolchainBinDir	.vscode/launch.json	/^            "toolchainBinDir": "\/home\/bob\/.platformio\/packages\/toolchain-atmelavr\/bin",$/;"	s	object:configurations.2
+type	.vscode/launch.json	/^                "type": "PlatformIO",$/;"	s	object:configurations.0.preLaunchTask
+type	.vscode/launch.json	/^            "type": "platformio-debug",$/;"	s	object:configurations.0
+type	.vscode/launch.json	/^            "type": "platformio-debug",$/;"	s	object:configurations.1
+type	.vscode/launch.json	/^            "type": "platformio-debug",$/;"	s	object:configurations.2
+unwantedRecommendations	.vscode/extensions.json	/^    "unwantedRecommendations": [$/;"	a
+version	.vscode/c_cpp_properties.json	/^    "version": 4$/;"	n
+version	.vscode/launch.json	/^    "version": "0.2.0",$/;"	s

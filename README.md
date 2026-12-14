@@ -151,7 +151,6 @@ lib/Crossing/src/
   Crossing.h/.cpp     the crossing state machine, with no hardware code
   CrossingConfig.h    defaults, limits and timings
 test/test_crossing/   unit tests for the state machine (run with pio test -e native)
-.github/workflows/    CI: runs the tests and builds both firmware variants
 ```
 
 The crossing logic (`crossing::Controller`) is kept separate from the
